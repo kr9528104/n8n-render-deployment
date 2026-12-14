@@ -1,0 +1,36 @@
+{
+  "items": [
+    {
+      "id": "tiny-robot-lost-star-001",
+      "status": "queued",
+      "title": "The Tiny Robot Who Saved a Star",
+      "description": "A tiny original cartoon adventure about kindness and sharing your light. #Shorts #CartoonStory",
+      "tags": ["shorts", "cartoon story", "original animation", "kindness", "robot"],
+      "hook": "A tiny robot heard a star fall from the sky. Could he help it get home?",
+      "scenes": [
+        {"heading": "A strange sound", "body": "On a quiet moonlit hill, Bolt the tiny robot heard a soft ping from the sky.", "narration": "On a quiet moonlit hill, Bolt the tiny robot heard a soft ping from the sky."},
+        {"heading": "A fallen star", "body": "A little star had fallen into the valley. Its light was fading, and it could not fly home.", "narration": "A little star had fallen into the valley. Its light was fading, and it could not fly home."},
+        {"heading": "A clever plan", "body": "Bolt built a paper rocket from his toolbox, but a sudden wind pushed it away.", "narration": "Bolt built a paper rocket from his toolbox, but a sudden wind pushed it away."},
+        {"heading": "A brighter idea", "body": "Bolt used his own glowing battery to guide the star upward, one bright step at a time.", "narration": "Then Bolt used his own glowing battery to guide the star upward, one bright step at a time."},
+        {"heading": "A little lesson", "body": "The star reached the sky and shone brighter than ever. Sharing your light helps others shine.", "narration": "The star reached the sky and shone brighter than ever. Bolt learned that sharing your light can help someone shine."}
+      ],
+      "cta": "Follow for another tiny adventure tomorrow."
+    },
+    {
+      "id": "moonseed-002",
+      "status": "queued",
+      "title": "The Moonseed That Grew a Dream",
+      "description": "An original mini cartoon story about patience, courage, and a tiny seed. #Shorts #CartoonStory",
+      "tags": ["shorts", "cartoon story", "original animation", "moon", "dream"],
+      "hook": "What happens when a tiny seed lands on the moon?",
+      "scenes": [
+        {"heading": "A tiny visitor", "body": "A little seed drifted through space and landed beside a quiet moon crater.", "narration": "A little seed drifted through space and landed beside a quiet moon crater."},
+        {"heading": "No rain here", "body": "It waited for rain, but the moon was silent and dry.", "narration": "It waited for rain, but the moon was silent and dry."},
+        {"heading": "A new friend", "body": "A curious rover noticed the seed and shared a drop of water from its emergency tank.", "narration": "A curious rover noticed the seed and shared a drop of water from its emergency tank."},
+        {"heading": "A brave sprout", "body": "Days passed. A green sprout pushed through the silver dust and reached for the stars.", "narration": "Days passed. A green sprout pushed through the silver dust and reached for the stars."},
+        {"heading": "A moon garden", "body": "Soon, the crater had its first tiny flower. One small act of help had changed the whole place.", "narration": "Soon, the crater had its first tiny flower. One small act of help had changed the whole place."}
+      ],
+      "cta": "Follow for more original little adventures."
+    }
+  ]
+}
